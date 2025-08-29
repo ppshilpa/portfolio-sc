@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --radius: 12px; }
+
+html, body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+.container-page {
+  @apply max-w-5xl mx-auto px-4;
+}
+
+.card {
+  @apply rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow bg-white;
+}
+
+.section-title {
+  @apply text-xl font-semibold tracking-tight text-gray-800;
+}
+
+.muted {
+  @apply text-gray-600;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full border px-3 py-1 text-sm font-medium;
+}
